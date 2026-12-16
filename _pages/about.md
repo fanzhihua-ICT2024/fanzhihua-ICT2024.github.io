@@ -17,11 +17,12 @@ My research focuses on developing high-efficiency processor architectures by exp
 
 | Category | CCF-A | CCF-B | CCF-C | Other | Total |
 |:--------:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Publications | **21** | **19** | **10** | **6** |**56** |
+| Publications | **22** | **19** | **10** | **6** |**57** |
 
 - **[HPCA-27]** [HARP: A Hierarchical Attention and Representation Sparsity Accelerator for Diffusion Transformers](). Yudong Mu, Minnan Pei, **Zhihua Fan\***, Zirui Ma, Gang Li, Zhuoran Song, Yu Huang, Dongrui Fan, Xiaochun Ye, Wenming Li. In IEEE International Symposium on High-Performance Computer Architecture. **(_CCF-A, Corresponding Author_)**
 - **[HPCA-27]** [GSPIM: A Temporal-Locality-Aware 4D Gaussian Splatting Accelerator with Polymorphic PIM and Multi-Frame Rendering Dataflow](). Zirui Ma, **Zhihua Fan\***, Haibin Wu, Dongrui Fan, Xiaochun Ye, Wenming Li. In IEEE International Symposium on High-Performance Computer Architecture. **(_CCF-A, Corresponding Author_)**
 - **[HPCA-27]** [Proteus: A Scalable and Adaptive PIM Architecture for LLM Inference](). Yu Huang, Haifeng Liu, Yi Zhang, Pengcheng Yao, Binbin Lin, Xueqi Li, **Zhihua Fan**, Lin Gu, Long Zheng, Xiaofei Liao, Hai Jin, Jingling Xue. In IEEE International Symposium on High-Performance Computer Architecture. **(_CCF-A_)**
+- **[TCAD-27]** [MRRGMap: Architecture-Agnostic Mapping for Spatial Accelerators with MRRG-Native Deep Reinforcement Learning]( ). Shengzhong Tang, **Zhihua Fan**, Ping Zhang, Xuejun An, Xiaochun Ye, Wenming Li. In IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (Just Accept). **(_CCF-A, Corresponding Author_)**
 - **[DATE-27]** [KVFlow: Unifying KV Cache Semantics and Streaming for Edge LLM Inference](). Kunming Zhang, **Zhihua Fan**, Yang Zhang, Yanhuan Liu, Zirui Ma, Lexin Wang, Yuqun Liu, Haibin Wu and Wenming Li. In Design, Automation & Test in Europe Conference & Exhibition (Just Accept). **(_CCF-B, Corresponding Author_)**
 - **[DATE-27]** [LISA: Locality-Adaptive Selection and Fused Execution for Efficient Sparse Softmax](). Yujie Zhu, Zhihua Fan, Duo Wang, Shantian Qin, Xiaochun Ye, Wenming Li. In Design, Automation & Test in Europe Conference & Exhibition (Just Accept). **(_CCF-B, Corresponding Author_)**
 - **[MICRO-26]** [SCARF: A Scene-Adaptive Depth-Guided G-3DGS Encoder Accelerator with Semantic Reuse and Fused Dataflow](). Zirui Ma, **Zhihua Fan\***, Haibin Wu, Wenxing Li, Fulin Zhang, Dongrui Fan, Xiaochun Ye, Wenming Li. In International Symposium on Microarchitecture. **(_CCF-A, Corresponding Author_)**
