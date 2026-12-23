@@ -17,8 +17,9 @@ My research focuses on developing high-efficiency processor architectures by exp
 
 | Category | CCF-A | CCF-B | CCF-C | Other | Total |
 |:--------:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Publications | **22** | **19** | **10** | **6** |**57** |
+| Publications | **23** | **19** | **10** | **6** |**58** |
 
+- **[ASPLOS-27]** [Tetris: A Hardware-Aware Packetization Framework for Pair-Based Sparse Execution in LLM Inference](). Tengfei Xia, **Zhihua Fan\***, Yudong Much, Zirui Ma, Xiaochun Ye, Wenming Li. In International Conference on Architectural Support for Programming Languages and Operating Systems. **(_CCF-A, Corresponding Author_)**
 - **[HPCA-27]** [HARP: A Hierarchical Attention and Representation Sparsity Accelerator for Diffusion Transformers](). Yudong Mu, Minnan Pei, **Zhihua Fan\***, Zirui Ma, Gang Li, Zhuoran Song, Yu Huang, Dongrui Fan, Xiaochun Ye, Wenming Li. In IEEE International Symposium on High-Performance Computer Architecture. **(_CCF-A, Corresponding Author_)**
 - **[HPCA-27]** [GSPIM: A Temporal-Locality-Aware 4D Gaussian Splatting Accelerator with Polymorphic PIM and Multi-Frame Rendering Dataflow](). Zirui Ma, **Zhihua Fan\***, Haibin Wu, Dongrui Fan, Xiaochun Ye, Wenming Li. In IEEE International Symposium on High-Performance Computer Architecture. **(_CCF-A, Corresponding Author_)**
 - **[HPCA-27]** [Proteus: A Scalable and Adaptive PIM Architecture for LLM Inference](). Yu Huang, Haifeng Liu, Yi Zhang, Pengcheng Yao, Binbin Lin, Xueqi Li, **Zhihua Fan**, Lin Gu, Long Zheng, Xiaofei Liao, Hai Jin, Jingling Xue. In IEEE International Symposium on High-Performance Computer Architecture. **(_CCF-A_)**
